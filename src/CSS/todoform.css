@@ -1,0 +1,76 @@
+/* TodoForm.css */
+
+.todo-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.todo-form input {
+  flex: 1;
+  padding: 12px 15px;
+  border: 2px solid #dee2e6;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+.todo-form input:focus {
+  border-color: #4dabf7;
+  box-shadow: 0 0 0 3px rgba(77, 171, 247, 0.2);
+}
+
+.todo-form button {
+  padding: 12px 20px;
+  background-color: #4dabf7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.todo-form button:hover {
+  background-color: #339af0;
+  transform: translateY(-1px);
+}
+
+.todo-form button:active {
+  transform: translateY(0);
+  background-color: #228be6;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .todo-form {
+    flex-direction: column;
+  }
+  
+  .todo-form button {
+    width: 100%;
+  }
+}
+.todo-form-container input {
+  flex: 1;
+  padding: 14px 20px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  outline: none;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.todo-form-container input:focus {
+  border-color: #4dabf7;
+  box-shadow: 0 0 0 3px rgba(77, 171, 247, 0.2);
+}
+
+.todo-form-container input::placeholder {
+  color: #9e9e9e;
+  opacity: 1;
+}

@@ -1,0 +1,110 @@
+/* TodoList.css */
+
+/* Main container */
+.todolist-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Todo items */
+.items {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.items:hover {
+  background-color: #e9ecef;
+  transform: translateY(-2px);
+}
+
+/* Edit text section */
+.editdtext {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-grow: 1;
+}
+
+.editdtext input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+/* Edit button section */
+.editbtn {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-grow: 1;
+}
+
+.editbtn span {
+  flex: 1;
+  font-size: 16px;
+  word-break: break-word;
+}
+
+/* Buttons */
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+button:hover {
+  background-color: #e9ecef;
+}
+
+/* Specific buttons */
+button svg {
+  font-size: 18px;
+  color: #495057;
+}
+
+button:hover svg {
+  color: #212529;
+}
+
+.cancelbtn:hover svg {
+  color: #dc3545;
+}
+
+/* Add some spacing between todo items */
+.items + .items {
+  margin-top: 10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .items {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .editbtn, .editdtext {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  
+  button {
+    margin-top: 5px;
+  }
+}
